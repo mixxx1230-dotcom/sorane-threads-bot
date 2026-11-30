@@ -667,5 +667,53 @@
       "age_hours": 75.8
     },
     "ai_summary": ""
+  },
+  {
+    "week": "11/23〜11/29",
+    "recorded_at": "2026-11-30 16:45",
+    "totals": {
+      "views": 84,
+      "likes": 1,
+      "replies": 0,
+      "posts": 4
+    },
+    "type_stats": {
+      "セルフケア": {
+        "count": 1,
+        "avg_views": 10,
+        "avg_replies": 0.0
+      },
+      "店舗・地域": {
+        "count": 1,
+        "avg_views": 15,
+        "avg_replies": 0.0
+      },
+      "その他": {
+        "count": 1,
+        "avg_views": 24,
+        "avg_replies": 0.0
+      },
+      "施術者目線": {
+        "count": 1,
+        "avg_views": 35,
+        "avg_replies": 0.0
+      }
+    },
+    "top_post": {
+      "id": "18645877783048716",
+      "text": "施術をしていて気づくのは、首肩がつらい方ほど呼吸が浅くなっていること。\n\n肩が上下する、息を止めていた、胸だけで呼吸している。ひとつでも当てはまれば、肩を少し後ろへ引いてゆっくり3呼吸。\n\n昼のうちに一度リセットしておくと、夕方の首肩が少し楽です🌿",
+      "timestamp": "2026-11-25T03:15:41+0000",
+      "permalink": "https://www.threads.com/@sorane_headspa/post/DgJir-QDi4F",
+      "media_type": "TEXT_POST",
+      "type": "施術者目線",
+      "views": 35,
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "age_hours": 124.5
+    },
+    "ai_summary": ""
   }
 ]
