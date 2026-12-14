@@ -758,5 +758,53 @@
       "age_hours": 147.6
     },
     "ai_summary": ""
+  },
+  {
+    "week": "12/07〜12/13",
+    "recorded_at": "2026-12-14 22:40",
+    "totals": {
+      "views": 321,
+      "likes": 0,
+      "replies": 0,
+      "posts": 4
+    },
+    "type_stats": {
+      "共感・習慣改善": {
+        "count": 1,
+        "avg_views": 257,
+        "avg_replies": 0.0
+      },
+      "問いかけ（選択肢形式）": {
+        "count": 1,
+        "avg_views": 8,
+        "avg_replies": 0.0
+      },
+      "施術者目線": {
+        "count": 1,
+        "avg_views": 35,
+        "avg_replies": 0.0
+      },
+      "店舗・地域": {
+        "count": 1,
+        "avg_views": 21,
+        "avg_replies": 0.0
+      }
+    },
+    "top_post": {
+      "id": "18119339333335887",
+      "text": "施術をしていて最近多いのが、後頭部のこわばりです。\n\n下を向いてスマホを見る時間が長いほど、首の付け根で頭を支え続けます。\n\n今だけスマホを少し目の高さへ。首の感じ、変わりますか？",
+      "timestamp": "2026-12-13T17:50:34+0000",
+      "permalink": "https://www.threads.com/@sorane_headspa/post/Dg5dHZKic3O",
+      "media_type": "TEXT_POST",
+      "type": "共感・習慣改善",
+      "views": 257,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "age_hours": 19.8
+    },
+    "ai_summary": ""
   }
 ]
