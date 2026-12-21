@@ -806,5 +806,48 @@
       "age_hours": 19.8
     },
     "ai_summary": ""
+  },
+  {
+    "week": "12/14〜12/20",
+    "recorded_at": "2026-12-21 14:05",
+    "totals": {
+      "views": 148,
+      "likes": 1,
+      "replies": 0,
+      "posts": 5
+    },
+    "type_stats": {
+      "その他": {
+        "count": 1,
+        "avg_views": 19,
+        "avg_replies": 0.0
+      },
+      "店舗・地域": {
+        "count": 2,
+        "avg_views": 18,
+        "avg_replies": 0.0
+      },
+      "共感・習慣改善": {
+        "count": 2,
+        "avg_views": 46,
+        "avg_replies": 0.0
+      }
+    },
+    "top_post": {
+      "id": "18423169879087730",
+      "text": "疲れすぎて、逆に眠れない夜はありませんか？😴\n\n頭の中だけ動き続けている方ほど、施術中に深く眠られることがあります。\n\n今夜はすぐ眠れそうですか？",
+      "timestamp": "2026-12-18T03:19:56+0000",
+      "permalink": "https://www.threads.com/@sorane_headspa/post/DhExdGujcQc",
+      "media_type": "TEXT_POST",
+      "type": "共感・習慣改善",
+      "views": 85,
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "age_hours": 73.8
+    },
+    "ai_summary": ""
   }
 ]
